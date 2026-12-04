@@ -19,6 +19,18 @@ Performs a safe, offline heuristic check of a URL for common phishing indicators
 
 **Skills:** Python, URL analysis, phishing awareness, defensive security
 
+### 4. [Network Health Monitor](network-health-monitor/)
+
+Checks DNS resolution, TCP connectivity, and HTTP response for one configured service. Includes a loopback demo, optional CSV records, and tests.
+
+**Skills:** DNS, TCP, HTTP, Python, fault isolation
+
+### 5. [NOC Incident Triage Lab](incident-triage-lab/)
+
+Deduplicates and groups synthetic site alerts, suggests incident priority, and includes a shift handoff runbook.
+
+**Skills:** Alert correlation, incident prioritization, escalation, Python
+
 ## How to Run
 
 Each project is self-contained and uses Python 3. No external packages are required.
